@@ -1,0 +1,27 @@
+{
+  "name": "latihan-vsc-e41252399",
+  "version": "1.0.0",
+  "description": "NAMA: SULTAN SHALAHUDDIN AL AYUBI",
+  "main": "index.js",
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "husky": "^9.1.7"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ghostbusterpopeye/latihan-vsc-E41252399.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ghostbusterpopeye/latihan-vsc-E41252399/issues"
+  },
+  "homepage": "https://github.com/Ghostbusterpopeye/latihan-vsc-E41252399#readme"
+}
