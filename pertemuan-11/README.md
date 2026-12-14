@@ -18,18 +18,19 @@ pertemuan-11/
     └── User.test.js
 ```
 
-| File | Isi |
-|------|-----|
-| `src/User.js` | Implementasi class `User` dan validasinya |
-| `tests/User.test.js` | Unit test untuk `User` dengan struktur AAA |
-| `src/ShoppingCart.js` | Implementasi `ShoppingCart` untuk tugas mandiri |
-| `tests/ShoppingCart.test.js` | Unit test untuk `ShoppingCart` |
-| `ci.yml` | Pipeline CI GitHub Actions |
-| `ANALISIS.md` | Analisis kasus dan roadmap 3 bulan |
-| `jest.config.js` | Konfigurasi Jest dan coverage threshold |
-| `.eslintrc.json` | Konfigurasi ESLint |
-| `.prettierrc` | Konfigurasi Prettier |
+| File                         | Isi                                             |
+| ---------------------------- | ----------------------------------------------- |
+| `src/User.js`                | Implementasi class `User` dan validasinya       |
+| `tests/User.test.js`         | Unit test untuk `User` dengan struktur AAA      |
+| `src/ShoppingCart.js`        | Implementasi `ShoppingCart` untuk tugas mandiri |
+| `tests/ShoppingCart.test.js` | Unit test untuk `ShoppingCart`                  |
+| `ci.yml`                     | Pipeline CI GitHub Actions                      |
+| `ANALISIS.md`                | Analisis kasus dan roadmap 3 bulan              |
+| `jest.config.js`             | Konfigurasi Jest dan coverage threshold         |
+| `.eslintrc.json`             | Konfigurasi ESLint                              |
+| `.prettierrc`                | Konfigurasi Prettier                            |
 
 Catatan:
+
 - File di folder ini adalah salinan referensi.
 - Source of truth tetap berada di root repo: `src/`, `tests/`, `.github/workflows/ci.yml`, `ANALISIS.md`, `README.md`.
