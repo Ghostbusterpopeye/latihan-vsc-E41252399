@@ -2,12 +2,28 @@
 
 Folder ini berisi ringkasan file utama dari tugas pertemuan 11 agar mudah dibaca:
 
+```text
+pertemuan-11/
+├── .eslintrc.json
+├── .prettierrc
+├── ANALISIS.md
+├── README.md
+├── ci.yml
+├── jest.config.js
+├── src/
+│   ├── ShoppingCart.js
+│   └── User.js
+└── tests/
+    ├── ShoppingCart.test.js
+    └── User.test.js
+```
+
 | File | Isi |
 |------|-----|
-| `User.js` | Implementasi class `User` dan validasinya |
-| `User.test.js` | Unit test untuk `User` dengan struktur AAA |
-| `ShoppingCart.js` | Implementasi `ShoppingCart` untuk tugas mandiri |
-| `ShoppingCart.test.js` | Unit test untuk `ShoppingCart` |
+| `src/User.js` | Implementasi class `User` dan validasinya |
+| `tests/User.test.js` | Unit test untuk `User` dengan struktur AAA |
+| `src/ShoppingCart.js` | Implementasi `ShoppingCart` untuk tugas mandiri |
+| `tests/ShoppingCart.test.js` | Unit test untuk `ShoppingCart` |
 | `ci.yml` | Pipeline CI GitHub Actions |
 | `ANALISIS.md` | Analisis kasus dan roadmap 3 bulan |
 | `jest.config.js` | Konfigurasi Jest dan coverage threshold |
