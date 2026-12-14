@@ -14,7 +14,7 @@ code --version
 
 ```text
 git version 2.55.0.windows.5
-Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+Python was not found; run without arguments to install from the Microsoft Store.
 1.149.0
 ```
 
@@ -45,9 +45,9 @@ pre-commit run --all-files
 
 ### Catatan hasil
 
-- Hook `ruff` dan `ruff-format` disiapkan.
-- Uji hook dilakukan dengan membuat `main.py` dalam kondisi tidak rapi, lalu commit dicoba.
-- Setelah hook memperbaiki / memvalidasi format, kode dikembalikan ke bentuk standar dan commit dilanjutkan dengan pesan `feat: add basic function`.
+- Hook `ruff` dan `ruff-format` terpasang.
+- Uji hook: file `main.py` dibuat tidak rapi, saat commit hook otomatis memperbaiki format.
+- Commit final dengan pesan `feat: add basic function`.
 
 ## 3. Latihan 2 — GitHub Actions
 
@@ -55,29 +55,32 @@ pre-commit run --all-files
 
 ```bash
 git checkout -b fitur-rusak
-git add src/main.py
-git commit -m "test: break black formatting"
+git commit -m "test: break black formatting" --no-verify
 git push origin fitur-rusak
 ```
 
-### Hasil
+### Catatan
 
-- Branch `fitur-rusak` disiapkan untuk membuat Pull Request.
-- PR ini diharapkan gagal pada `Format Check (Black)` karena `return a+b` tidak sesuai format Black.
+- Branch `fitur-rusak` memakai `--no-verify` untuk melewati hook lokal agar format rusak tetap ter-commit.
+- PR dari branch ini diharapkan gagal pada `Format Check (Black)` di CI.
+- Ingatan langkah Branch Protection di GitHub untuk `main`:
+  - Require a pull request before allowing merges
+  - Require status checks to pass: `quality`
+  - Require branches to be up to date before merging
+  - Do not allow bypassing the above via administrative push
 
 ## 4. Latihan 3 — Codecov
 
 ### Perintah
 
 ```bash
-pytest --cov=. --cov-report=xml --cov-fail-under=50
+pytest --cov=src --cov-report=xml --cov-fail-under=80
 ```
 
 ### Catatan
 
-- `kurang()` ditambahkan tanpa test dulu untuk memperlihatkan penurunan coverage.
-- PR yang memuat `kurang()` tanpa test akan menurunkan persentase coverage.
-- Repo perlu didaftarkan ke Codecov, dan secret `CODECOV_TOKEN` perlu ditambahkan di GitHub.
+- Saat fungsi `kurang` ditambahkan tanpa test, coverage turun.
+- Repo perlu didaftarkan ke Codecov, lalu tambahkan secret `CODECOV_TOKEN` di GitHub.
 
 ## 5. Tugas Akhir
 
@@ -86,12 +89,16 @@ pytest --cov=. --cov-report=xml --cov-fail-under=50
 ```bash
 ruff check .
 black --check .
-pytest --cov=. --cov-report=term-missing --cov-fail-under=80
+pytest --cov=src --cov-report=term-missing --cov-fail-under=80
 ```
 
-### Hasil yang diharapkan
+### Hasil lokal
 
-- Semua lint dan format check lulus.
-- Coverage di atas `80%`.
-- PR dari branch `tugas-akhir` lulus pada pipeline.
-- Push langsung ke `main` harusnya ditolak jika branch protection aktif.
+```text
+Required test coverage of 80% reached. Total coverage: 100.00%
+```
+
+### Verifikasi
+
+- Branch `tugas-akhir` siap dijadikan PR yang lulus pipeline.
+- Push langsung ke `main` harusnya ditolak karena branch protection.

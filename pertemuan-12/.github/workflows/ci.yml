@@ -33,4 +33,11 @@ jobs:
         run: black --check .
 
       - name: Test with pytest and coverage
-        run: pytest --cov=. --cov-fail-under=50
+        run: pytest --cov=. --cov-report=xml --cov-fail-under=80
+
+      - name: Upload coverage to Codecov
+        uses: codecov/codecov-action@v3
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          files: ./coverage.xml
+          fail_ci_if_error: true
