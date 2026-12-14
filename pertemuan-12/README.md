@@ -13,6 +13,7 @@ pytest --cov=src --cov-report=term-missing --cov-fail-under=80
 ## Ringkasan pipeline CI
 
 Pipeline GitHub Actions (`.github/workflows/ci.yml`) menjalankan:
+
 - setup Python 3.11
 - instal dependensi dari `requirements.txt`
 - `ruff check .`

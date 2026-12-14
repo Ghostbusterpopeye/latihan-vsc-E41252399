@@ -19,6 +19,7 @@ Python was not found; run without arguments to install from the Microsoft Store.
 ```
 
 Catatan:
+
 - Di environment ini, Python hanya tersedia lewat launcher `py`, jadi perintah Python dijalankan dengan `py -m ...`.
 
 ```bash
@@ -30,6 +31,7 @@ Python 3.13.4
 ```
 
 Catatan tambahan:
+
 - Panduan memakai Python `3.11`.
 - Lokal tersedia Python `3.13`.
 - CI tetap memakai `Python 3.11` sesuai konfigurasi workflow.

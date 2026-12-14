@@ -1,0 +1,4 @@
+node_modules/
+coverage/
+pertemuan-12/venv/
+pertemuan-12/.pytest_cache/
