@@ -6,3 +6,5 @@ coverage/
 .DS_Store
 tugas_pertemuan11.md
 tugas_pertemuan12.md
+pertemuan-12/venv/
+pertemuan-12/.pytest_cache/
