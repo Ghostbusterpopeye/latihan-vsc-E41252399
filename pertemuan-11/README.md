@@ -1,4 +1,4 @@
-# Pertemuan 11 — Panduan Bacaan untuk Dosen
+# Pertemuan 11 — Panduan Bacaan 
 
 Folder ini berisi ringkasan file utama dari tugas pertemuan 11 agar mudah dibaca:
 
