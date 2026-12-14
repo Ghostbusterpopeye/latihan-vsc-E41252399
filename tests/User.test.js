@@ -23,11 +23,15 @@ describe('User', () => {
 
   describe('when name is empty', () => {
     test('should throw Name required when name is null', () => {
-      expect(() => new User(null, 'john@test.com', 25)).toThrow('Name required');
+      expect(() => new User(null, 'john@test.com', 25)).toThrow(
+        'Name required'
+      );
     });
 
     test('should throw Name required when name is undefined', () => {
-      expect(() => new User(undefined, 'john@test.com', 25)).toThrow('Name required');
+      expect(() => new User(undefined, 'john@test.com', 25)).toThrow(
+        'Name required'
+      );
     });
 
     test('should throw Name required when name is empty string', () => {
@@ -35,7 +39,9 @@ describe('User', () => {
     });
 
     test('should throw Name required when name is only spaces', () => {
-      expect(() => new User('   ', 'john@test.com', 25)).toThrow('Name required');
+      expect(() => new User('   ', 'john@test.com', 25)).toThrow(
+        'Name required'
+      );
     });
   });
 
@@ -57,21 +63,29 @@ describe('User', () => {
     });
 
     test('should throw Invalid email when email has space', () => {
-      expect(() => new User('John', 'john test.com', 25)).toThrow('Invalid email');
+      expect(() => new User('John', 'john test.com', 25)).toThrow(
+        'Invalid email'
+      );
     });
   });
 
   describe('when age is invalid', () => {
     test('should throw Invalid age when age is negative', () => {
-      expect(() => new User('John', 'john@test.com', -1)).toThrow('Invalid age');
+      expect(() => new User('John', 'john@test.com', -1)).toThrow(
+        'Invalid age'
+      );
     });
 
     test('should throw Invalid age when age is greater than 150', () => {
-      expect(() => new User('John', 'john@test.com', 151)).toThrow('Invalid age');
+      expect(() => new User('John', 'john@test.com', 151)).toThrow(
+        'Invalid age'
+      );
     });
 
     test('should throw Invalid age when age is 151', () => {
-      expect(() => new User('John', 'john@test.com', 151)).toThrow('Invalid age');
+      expect(() => new User('John', 'john@test.com', 151)).toThrow(
+        'Invalid age'
+      );
     });
   });
 
